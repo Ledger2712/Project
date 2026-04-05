@@ -11,7 +11,7 @@
         <DataGrid x:Name="dgParts"
                   Margin="10,138,28,10" SelectionChanged="dgParts_SelectionChanged"/>
 
-        <Button x:Name="bAddpart" Content="Добавить запчасть" 
+        <Button x:Name="bAddpart" Content="Добавить &#10; запчасть" 
         Margin="693,18,28,357" />
 
         <Button x:Name="bUpdate" Content="Обновить таблицу"

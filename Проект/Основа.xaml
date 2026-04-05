@@ -24,7 +24,7 @@
 
         <Button x:Name="bUpdate" Content="Обновить таблицу"
                 Margin="50,76,635,327" Height="31"/>
-        
+
         <Button x:Name="bsee" Content="Посмотреть недостающие детали"
                 Margin="19,21,579,377" Height="31"/>
         
